@@ -1,0 +1,135 @@
+
+/* BASIC PAGE */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: blue;
+}
+
+/* MAIN CONTENT */
+.container,
+.content {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* SECTION HEADING */
+.heading {
+    text-align: center;
+    color: navy;
+}
+
+/* FLEXBOX CARDS */
+.container,
+.menu,
+.events,
+.skills {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.card:hover {
+    box-shadow: 0 4px 10px gray;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* BUTTON */
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+/* FORM */
+.form-box {
+    background-color: white;
+    width: 350px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* FOOTER */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

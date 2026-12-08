@@ -1,0 +1,16 @@
+.container {
+      display: flex;              
+      justify-content: center;    
+      align-items: center;        
+      gap: 20px;                  
+      height: 100vh;             
+    }
+
+    .circle {
+      width: 100px;
+      height: 100px;
+      background-color: black;
+      border-radius: 50%;
+    }
+    p{text-align: center;
+    margin-top: 10px;}

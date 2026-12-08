@@ -1,0 +1,32 @@
+p{
+    width: 200px;
+    margin: 4px;
+    border: 2px;
+    border-color:aqua;
+    background-color: blue;
+    padding: 40px;
+    border-radius: 20px 50px;
+    box-sizing: border-box;
+    box-shadow: 20px 30px 30px pink;
+    /* static is already the default for paragraphs */
+    position: relative;
+    top: 20px;  /* Moves the paragraph 20px down from its normal spot */
+    left: 15px; /* Moves the paragraph 15px to the right */
+    .container {
+    position: relative; /* Acts as the anchor for the absolute child */
+    width: 300px;
+    height: 300px;
+}
+
+.box {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: coral;
+}
+
+
+
+}

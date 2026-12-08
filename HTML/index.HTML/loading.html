@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Loading Page</title>
+  <style>
+    .container {
+      display: flex;
+      flex-direction: column; /* Stacks the circles wrapper and text vertically */
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .circles-wrapper {
+      display: flex; /* Keeps the circles side-by-side */
+      gap: 20px;
+    }
+
+    .circle {
+      width: 100px;
+      height: 100px;
+      background-color: black;
+      border-radius: 50%;
+    }
+
+    p {
+      text-align: center;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Please Wait</h1>
+  
+  <div class="container">
+    <div class="circles-wrapper">
+      <div class="circle"></div>
+      <div class="circle"></div>
+      <div class="circle"></div>
+    </div>
+    <p>Loading your Dashboard...</p>
+  </div>
+</body>
+</html>
